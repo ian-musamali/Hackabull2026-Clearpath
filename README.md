@@ -1,7 +1,7 @@
 # Hackabull2026-Clearpath
 # OpenSight (working title)
 
-## Brainstorm — [DATE] — [HACKATHON NAME]
+## Brainstorm — 
 
 ### The idea
 Wearable AI navigation assistant for the visually impaired.
